@@ -1,0 +1,3 @@
+[submodule "upstream-bitfeed"]
+	path = upstream-bitfeed
+	url = https://github.com/bitfeed-project/bitfeed.git
